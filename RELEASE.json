@@ -1,7 +1,7 @@
 {
   "product_id": "contract-check-shop-b2a4ae",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "template": "generic-desk",
   "policy_version": "1",
-  "order_id": "check-order-1"
+  "order_id": "check-change-1"
 }
